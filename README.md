@@ -1,4 +1,4 @@
-Currently learening Cyber Security and AI/ML
+Currently learning Cyber Security and AI/ML
 <br>
 Currently learning modding game
 <br>
