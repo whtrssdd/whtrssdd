@@ -1,5 +1,7 @@
 Currently learening Cyber Security and AI/ML
+<br>
 Currently learning modding game
+<br>
 Currently working on spotify lyrics fetcher using python
 
 <!--
