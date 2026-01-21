@@ -1,8 +1,8 @@
-Currently learning Cyber Security and AI/ML
+If you see this, it means you can read.
 <br>
-Currently learning modding game
+If you want to know more about me, this github will tell you everything. But curently im too lazy to manage this github. So just do simple OSINT and you will know all about me.
 <br>
-Currently working on spotify lyrics fetcher using python
+All github repo are private rightnow, not yet managed.
 
 <!--
 ## Hi there 👋
