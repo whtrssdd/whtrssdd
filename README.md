@@ -1,8 +1,4 @@
-If you see this, it means you can read.
-<br>
-If you want to know more about me, this github will tell you everything. But curently im too lazy to manage this github. So just do simple OSINT and you will know all about me.
-<br>
-All github repo are private rightnow, not yet managed.
+Too lazy to manage.
 
 <!--
 ## Hi there 👋
