@@ -1,5 +1,7 @@
 Too lazy to manage.
 
+curently developing lyrics apps.
+
 <!--
 ## Hi there 👋
 
